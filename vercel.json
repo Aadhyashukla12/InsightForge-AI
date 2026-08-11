@@ -1,20 +1,15 @@
 {
   "version": 2,
-  "framework": null,
-  "buildCommand": "echo Static frontend",
-  "outputDirectory": "blogboard",
-  "rewrites": [
+  "builds": [
     {
-      "source": "/",
-      "destination": "/web/index.html"
-    },
+      "src": "blogboard/web/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
     {
-      "source": "/category.html",
-      "destination": "/web/category.html"
-    },
-    {
-      "source": "/post.html",
-      "destination": "/web/post.html"
+      "src": "/(.*)",
+      "dest": "/blogboard/web/$1"
     }
   ]
 }
