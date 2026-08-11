@@ -1,0 +1,12 @@
+boto3
+fastapi
+langchain-core
+langchain-groq
+langgraph
+opik
+pydantic
+pydantic-settings
+python-dotenv
+requests
+sentry-sdk
+uvicorn
