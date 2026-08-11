@@ -1,0 +1,32 @@
+[
+  {
+    "id": "blogs/ml/edge-ai-machine-learning.md",
+    "category": "ml",
+    "topic": "Edge AI: Machine Learning on Resource-Constrained Devices",
+    "subtopics": "Model pruning techniques, Knowledge distillation methods, Federated learning for edge AI, TinyML frameworks and tools",
+    "title": "Edge AI: ML on Devices",
+    "description": "Learn about Edge AI and how to deploy ML models on resource-constrained devices.",
+    "date": "2026-08-12",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "4 min",
+    "qualityScore": 85,
+    "strengths": "The article provides a comprehensive overview of Edge AI, covering key techniques and tools such as model pruning, knowledge distillation, federated learning, and TinyML frameworks.",
+    "file": "blogs/ml/edge-ai-machine-learning.md"
+  },
+  {
+    "id": "blogs/ml/explainable-ai.md",
+    "category": "ml",
+    "topic": "Explainable AI: Unlocking Transparency in Machine Learning Models",
+    "subtopics": "Model interpretability techniques, Uncertainty estimation methods, Model explainability frameworks, Adversarial attack defense",
+    "title": "Explainable AI",
+    "description": "Unlock transparency in machine learning models with explainable AI techniques and methods.",
+    "date": "2026-08-11",
+    "tags": [
+      "ml"
+    ],
+    "readTime": "4 min",
+    "file": "blogs/ml/explainable-ai.md"
+  }
+]
