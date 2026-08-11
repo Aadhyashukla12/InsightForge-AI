@@ -1,8 +1,18 @@
 import os
+import sys
 from datetime import datetime, timezone, timedelta
+from pathlib import Path
 
 from fastapi import FastAPI
 from pydantic import BaseModel
+
+# Railway runs from /blogboard, while the package imports expect
+# the project root to be on Python's path.
+BACKEND_DIR = Path(__file__).resolve().parent
+ROOT_DIR = BACKEND_DIR.parent
+
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
 
 from blogboard.graph.graph import graph
 
