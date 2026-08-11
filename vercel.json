@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "framework": null,
+  "buildCommand": "echo Static frontend",
+  "outputDirectory": "blogboard",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/web/index.html"
+    },
+    {
+      "source": "/category.html",
+      "destination": "/web/category.html"
+    },
+    {
+      "source": "/post.html",
+      "destination": "/web/post.html"
+    }
+  ]
+}
